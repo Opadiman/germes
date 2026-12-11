@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://ttk-hermes.ru
+Sitemap: https://ttk-hermes.ru/sitemap.xml
